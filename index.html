@@ -796,8 +796,8 @@ a{color:#5A4030}a:hover{color:#2a1d14}
 .mi .fr{font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:600;color:#4A1D00}
 .mi .rows{max-width:1120px;margin:56px auto 0;padding:0 32px 104px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .mi .row{border-radius:36px;padding:34px 34px 14px;display:flex;flex-direction:column;gap:10px;box-shadow:0 18px 40px rgba(74,29,0,.05),inset 0 1px 0 rgba(255,255,255,.7);overflow:hidden}
-.mi .row:nth-child(1){background:radial-gradient(70% 60% at 85% 90%,#FFE3CF 0%,rgba(255,227,207,0) 70%),linear-gradient(160deg,#FDF2E8,#FBE8D8)}
-.mi .row:nth-child(2){background:radial-gradient(70% 60% at 85% 90%,#E4DEFA 0%,rgba(228,222,250,0) 70%),linear-gradient(160deg,#F3F0FD,#EAE5FB)}
+.mi .row:has(.c1){background:radial-gradient(70% 60% at 85% 90%,#FFE3CF 0%,rgba(255,227,207,0) 70%),linear-gradient(160deg,#FDF2E8,#FBE8D8)}
+.mi .row:has(.c2){background:radial-gradient(70% 60% at 85% 90%,#E4DEFA 0%,rgba(228,222,250,0) 70%),linear-gradient(160deg,#F3F0FD,#EAE5FB)}
 .mi .row:has(.c3){background:radial-gradient(70% 60% at 85% 90%,#F8D7E2 0%,rgba(248,215,226,0) 70%),linear-gradient(160deg,#FDF0F3,#FAE3EA)}
 .mi .row:has(.c4){background:radial-gradient(70% 60% at 85% 90%,#DDEBCB 0%,rgba(221,235,203,0) 70%),linear-gradient(160deg,#F4F7EC,#EAF1DF)}
 .mi .rt{font-weight:600;font-size:28px;line-height:1.15;letter-spacing:-.01em;color:#4A3426}
@@ -1254,8 +1254,8 @@ a{color:#5A4030}a:hover{color:#2a1d14}
 .mi .h2{font-size:clamp(30px,3.4vw,46px);line-height:1.04;letter-spacing:-.02em;color:#4A3426}
 .mi .rows{max-width:1180px;gap:24px;margin-top:52px}
 .mi .row{position:relative;min-height:428px;padding:62px 42px 34px;display:block;border-radius:0;box-shadow:none;overflow:visible;filter:drop-shadow(0 18px 26px rgba(130,90,60,.07))}
-.mi .row:nth-child(1){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FBE7D3'/%3E%3Cstop offset='1' stop-color='%23FAE1CA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M44 18C150 12 330 4 418 4C446 4 460 22 460 52L460 312C460 342 444 360 414 360C320 360 160 354 56 348C26 346 8 330 6 300L2 60C0 34 16 20 44 18Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
-.mi .row:nth-child(2){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23F0EAFC'/%3E%3Cstop offset='1' stop-color='%23E8DFF9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M40 16C150 10 330 4 416 6C448 7 460 26 460 58L458 304C458 338 440 356 404 358C300 362 150 360 54 356C22 354 4 336 4 302L2 56C2 30 16 18 40 16Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.mi .row:has(.c1){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FBE7D3'/%3E%3Cstop offset='1' stop-color='%23FAE1CA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M44 18C150 12 330 4 418 4C446 4 460 22 460 52L460 312C460 342 444 360 414 360C320 360 160 354 56 348C26 346 8 330 6 300L2 60C0 34 16 20 44 18Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.mi .row:has(.c2){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23F0EAFC'/%3E%3Cstop offset='1' stop-color='%23E8DFF9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M40 16C150 10 330 4 416 6C448 7 460 26 460 58L458 304C458 338 440 356 404 358C300 362 150 360 54 356C22 354 4 336 4 302L2 56C2 30 16 18 40 16Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
 .mi .row:has(.c3){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FCE6EA'/%3E%3Cstop offset='1' stop-color='%23F9DDE4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M42 30C150 20 320 6 414 4C446 4 460 22 460 54L458 306C458 338 440 356 406 356C300 358 150 360 56 356C24 354 6 336 6 304L4 72C4 46 18 32 42 30Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
 .mi .row:has(.c4){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23E8EED6'/%3E%3Cstop offset='1' stop-color='%23DCE6C6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M46 6C150 10 320 10 418 14C448 16 460 32 460 64L458 300C458 332 442 350 410 352C300 356 150 362 60 360C26 360 6 342 4 310L2 50C2 22 18 6 46 6Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
 
@@ -1345,7 +1345,7 @@ a{color:#5A4030}a:hover{color:#2a1d14}
   .mi .art{position:relative;right:auto;top:auto;width:240px;height:276px;margin:26px auto 0;overflow:visible;transform:none;zoom:1.12}
   .mi .clay{left:-218px;top:-54px}
   .mi .row{padding-bottom:34px}
-  .mi .row:nth-child(2) .art{height:304px}.mi .row:nth-child(2) .clay{left:-232px;top:-30px}
+  .mi .row:has(.c2) .art{height:304px}.mi .row:has(.c2) .clay{left:-232px;top:-30px}
   .mi .row:has(.c3) .art{height:250px}.mi .row:has(.c3) .clay{left:-190px;top:-96px}
   .mi .row:has(.c4) .art{height:244px}.mi .row:has(.c4) .clay{left:-224px;top:-100px}
 }
@@ -1518,6 +1518,28 @@ a{color:#5A4030}a:hover{color:#2a1d14}
 <section id="features" class="mi" style="background-color: #FFFFFF">
 <h2 class="h2">Stop starting over.<br>Start&nbsp;moving&nbsp;forward.</h2>
 <div class="rows">
+<!-- 3. Themes: Noah walks up the levels, the Insight Card comes up at the top -->
+<div class="row">
+
+<h3 class="rt">Turn your thoughts<br>into action</h3>
+<div class="art">
+<div class="clay c3" aria-hidden="true">
+<span class="trd" style="left:190px;top:296px;width:58px;height:36px"></span>
+<span class="trd" style="left:252px;top:260px;width:58px;height:72px"></span>
+<span class="trd" style="left:314px;top:224px;width:58px;height:108px"></span>
+<span class="trd" style="left:376px;top:188px;width:58px;height:144px"></span>
+<span class="orb pink" style="--s: 70px; left: 308px; top: 156px; z-index:5">
+<span class="face" style="translate: calc(var(--s) * 0.1) calc(var(--s) * -0.1)"><i></i><i></i></span></span>
+<span class="glow" style="left:330px;top:78px"></span>
+<span class="tro" style="left:367px;top:101px"><svg width="76" height="88" viewBox="0 0 64 74"><defs><linearGradient id="trophyGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset=".55" stop-color="#F6BE3C"/><stop offset="1" stop-color="#E39B1F"/></linearGradient></defs><path d="M16 12 C4 12 4 32 20 34" fill="none" stroke="#F2B33D" stroke-width="5" stroke-linecap="round"/><path d="M48 12 C60 12 60 32 44 34" fill="none" stroke="#E9A82C" stroke-width="5" stroke-linecap="round"/><path d="M14 6 H50 V22 C50 34 42 42 32 42 C22 42 14 34 14 22 Z" fill="url(#trophyGold)"/><rect x="28" y="41" width="8" height="12" rx="2" fill="#EDAA2E"/><rect x="18" y="52" width="28" height="9" rx="4" fill="url(#trophyGold)"/><rect x="14" y="60" width="36" height="10" rx="4" fill="#D9C2AE"/><ellipse cx="23" cy="16" rx="3.4" ry="7" fill="#fff" opacity=".55" transform="rotate(12 23 16)"/></svg></span>
+<svg class="spk" style="left: 354px; top: 92px" width="16" height="16" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#F2B33D"/></svg>
+<svg class="spk" style="left: 440px; top: 104px" width="13" height="13" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#E57C9B"/></svg>
+<svg class="spk" style="left: 436px; top: 158px" width="11" height="11" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#F2B33D"/></svg>
+</div>
+</div>
+<p class="rd">Work through a topic in four guided steps and get a personal insight card with your key takeaways and next steps.</p>
+</div>
+
 <!-- 1. Help me decide: Noah weighs both, then jumps onto the one Noah would pick -->
 <div class="row">
 
@@ -1567,32 +1589,10 @@ a{color:#5A4030}a:hover{color:#2a1d14}
 <p class="rd">Work through what’s holding you back, get clear on what you want and turn your insights into next steps.</p>
 </div>
 
-<!-- 3. Themes: Noah walks up the levels, the Insight Card comes up at the top -->
-<div class="row">
-
-<h3 class="rt">Turn your thoughts<br>into action</h3>
-<div class="art">
-<div class="clay c3" aria-hidden="true">
-<span class="trd" style="left:190px;top:296px;width:58px;height:36px"></span>
-<span class="trd" style="left:252px;top:260px;width:58px;height:72px"></span>
-<span class="trd" style="left:314px;top:224px;width:58px;height:108px"></span>
-<span class="trd" style="left:376px;top:188px;width:58px;height:144px"></span>
-<span class="orb pink" style="--s: 70px; left: 308px; top: 156px; z-index:5">
-<span class="face" style="translate: calc(var(--s) * 0.1) calc(var(--s) * -0.1)"><i></i><i></i></span></span>
-<span class="glow" style="left:330px;top:78px"></span>
-<span class="tro" style="left:367px;top:101px"><svg width="76" height="88" viewBox="0 0 64 74"><defs><linearGradient id="trophyGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset=".55" stop-color="#F6BE3C"/><stop offset="1" stop-color="#E39B1F"/></linearGradient></defs><path d="M16 12 C4 12 4 32 20 34" fill="none" stroke="#F2B33D" stroke-width="5" stroke-linecap="round"/><path d="M48 12 C60 12 60 32 44 34" fill="none" stroke="#E9A82C" stroke-width="5" stroke-linecap="round"/><path d="M14 6 H50 V22 C50 34 42 42 32 42 C22 42 14 34 14 22 Z" fill="url(#trophyGold)"/><rect x="28" y="41" width="8" height="12" rx="2" fill="#EDAA2E"/><rect x="18" y="52" width="28" height="9" rx="4" fill="url(#trophyGold)"/><rect x="14" y="60" width="36" height="10" rx="4" fill="#D9C2AE"/><ellipse cx="23" cy="16" rx="3.4" ry="7" fill="#fff" opacity=".55" transform="rotate(12 23 16)"/></svg></span>
-<svg class="spk" style="left: 354px; top: 92px" width="16" height="16" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#F2B33D"/></svg>
-<svg class="spk" style="left: 440px; top: 104px" width="13" height="13" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#E57C9B"/></svg>
-<svg class="spk" style="left: 436px; top: 158px" width="11" height="11" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#F2B33D"/></svg>
-</div>
-</div>
-<p class="rd">Work through a topic in four guided steps and get a personal insight card with your key takeaways and next steps.</p>
-</div>
-
 <!-- 5. Themes: the twelve areas you can pick from -->
 <div class="row r5">
-<div class="tx"><h3 class="rt">Pick a theme</h3><p class="rd">Twelve areas of life, from friends to finances. Choose one and ask what you want clarity&nbsp;on.</p></div>
-<div class="thg"><div class="tht"><span class="pf" style="--bd: #FBD8B2"><img src="/Images/themes/art-daily-life-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Daily life</b></div><div class="tht"><span class="pf" style="--bd: #FBD8B2"><img src="/Images/themes/art-finances-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Finances</b></div><div class="tht"><span class="pf" style="--bd: #FBD8B2"><img src="/Images/themes/art-interests-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Interests</b></div><div class="tht"><span class="pf" style="--bd: #FCBFCB"><img src="/Images/themes/art-family-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Family</b></div><div class="tht"><span class="pf" style="--bd: #F9C5D2"><img src="/Images/themes/art-friends-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Friends</b></div><div class="tht"><span class="pf" style="--bd: #F7C1CF"><img src="/Images/themes/art-relationships-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Relationships</b></div><div class="tht"><span class="pf" style="--bd: #CBCCFE"><img src="/Images/themes/art-identity-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Identity</b></div><div class="tht"><span class="pf" style="--bd: #CFD1FD"><img src="/Images/themes/art-values-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Values</b></div><div class="tht"><span class="pf" style="--bd: #D0D3F9"><img src="/Images/themes/art-life-story-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Life story</b></div><div class="tht"><span class="pf" style="--bd: #C5F5D7"><img src="/Images/themes/art-goals-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Goals</b></div><div class="tht"><span class="pf" style="--bd: #C7F5D8"><img src="/Images/themes/art-growth-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Growth</b></div><div class="tht"><span class="pf" style="--bd: #C7F5D8"><img src="/Images/themes/art-dreams-tile.webp?v=3" alt="" width="104" height="104" loading="lazy"></span><b>Dreams</b></div></div>
+<div class="tx"><h3 class="rt">Pick a theme</h3><p class="rd">Explore twelve areas of life, from friendships to finances. Choose one and decide what you’d like to work on.</p></div>
+<div class="thg"><div class="tht"><span class="pf" style="--bd: #FBD8B2"><img src="/Images/themes/art-daily-life-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Daily life</b></div><div class="tht"><span class="pf" style="--bd: #FBD8B2"><img src="/Images/themes/art-finances-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Finances</b></div><div class="tht"><span class="pf" style="--bd: #FBD8B2"><img src="/Images/themes/art-interests-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Interests</b></div><div class="tht"><span class="pf" style="--bd: #FCBFCB"><img src="/Images/themes/art-family-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Family</b></div><div class="tht"><span class="pf" style="--bd: #F9C5D2"><img src="/Images/themes/art-friends-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Friends</b></div><div class="tht"><span class="pf" style="--bd: #F7C1CF"><img src="/Images/themes/art-relationships-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Relationships</b></div><div class="tht"><span class="pf" style="--bd: #CBCCFE"><img src="/Images/themes/art-identity-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Identity</b></div><div class="tht"><span class="pf" style="--bd: #CFD1FD"><img src="/Images/themes/art-values-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Values</b></div><div class="tht"><span class="pf" style="--bd: #D0D3F9"><img src="/Images/themes/art-life-story-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Life story</b></div><div class="tht"><span class="pf" style="--bd: #C5F5D7"><img src="/Images/themes/art-goals-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Goals</b></div><div class="tht"><span class="pf" style="--bd: #C7F5D8"><img src="/Images/themes/art-growth-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Growth</b></div><div class="tht"><span class="pf" style="--bd: #C7F5D8"><img src="/Images/themes/art-dreams-t4.webp" alt="" width="104" height="104" loading="lazy"></span><b>Dreams</b></div></div>
 </div>
 </div>
 </section>
