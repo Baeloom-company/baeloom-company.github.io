@@ -130,7 +130,7 @@ function initCookieBanner() {
       #baeloom-cookie-banner button{flex:1;height:46px;padding:0 12px;border-radius:999px;font-family:'Albert Sans',sans-serif;font-size:15px;font-weight:700;border:0;cursor:pointer;transition:background-color .15s ease}
       #baeloom-cookie-banner .bcb-no{background:rgba(74,29,0,.06);color:#4A1D00}
       #baeloom-cookie-banner .bcb-yes{background:#FF6D1F;color:#fff;box-shadow:0 8px 18px -8px rgba(255,109,31,.6)}
-      @media (hover:hover){#baeloom-cookie-banner .bcb-no:hover{background:rgba(74,29,0,.1)}#baeloom-cookie-banner .bcb-yes:hover{background:#E8611A}}
+      @media (hover:hover){#baeloom-cookie-banner .bcb-no:hover{background:rgba(74,29,0,.1)}#baeloom-cookie-banner .bcb-yes:hover{background:#4A1D00}}
     `;
     document.head.appendChild(st);
   }
