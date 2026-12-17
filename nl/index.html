@@ -798,8 +798,8 @@ a{color:#5A4030}a:hover{color:#2a1d14}
 .mi .row{border-radius:36px;padding:34px 34px 14px;display:flex;flex-direction:column;gap:10px;box-shadow:0 18px 40px rgba(74,29,0,.05),inset 0 1px 0 rgba(255,255,255,.7);overflow:hidden}
 .mi .row:nth-child(1){background:radial-gradient(70% 60% at 85% 90%,#FFE3CF 0%,rgba(255,227,207,0) 70%),linear-gradient(160deg,#FDF2E8,#FBE8D8)}
 .mi .row:nth-child(2){background:radial-gradient(70% 60% at 85% 90%,#E4DEFA 0%,rgba(228,222,250,0) 70%),linear-gradient(160deg,#F3F0FD,#EAE5FB)}
-.mi .row:nth-child(3){background:radial-gradient(70% 60% at 85% 90%,#F8D7E2 0%,rgba(248,215,226,0) 70%),linear-gradient(160deg,#FDF0F3,#FAE3EA)}
-.mi .row:nth-child(4){background:radial-gradient(70% 60% at 85% 90%,#DDEBCB 0%,rgba(221,235,203,0) 70%),linear-gradient(160deg,#F4F7EC,#EAF1DF)}
+.mi .row:has(.c3){background:radial-gradient(70% 60% at 85% 90%,#F8D7E2 0%,rgba(248,215,226,0) 70%),linear-gradient(160deg,#FDF0F3,#FAE3EA)}
+.mi .row:has(.c4){background:radial-gradient(70% 60% at 85% 90%,#DDEBCB 0%,rgba(221,235,203,0) 70%),linear-gradient(160deg,#F4F7EC,#EAF1DF)}
 .mi .rt{font-weight:600;font-size:28px;line-height:1.15;letter-spacing:-.01em;color:#4A3426}
 .mi .rd{font-size:16.5px;line-height:1.5;color:#7A6352;max-width:380px}
 .mi .art{order:2;margin-top:auto;padding-top:8px;display:flex;justify-content:center}
@@ -1256,13 +1256,13 @@ a{color:#5A4030}a:hover{color:#2a1d14}
 .mi .row{position:relative;min-height:428px;padding:62px 42px 34px;display:block;border-radius:0;box-shadow:none;overflow:visible;filter:drop-shadow(0 18px 26px rgba(130,90,60,.07))}
 .mi .row:nth-child(1){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FBE7D3'/%3E%3Cstop offset='1' stop-color='%23FAE1CA'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M44 18C150 12 330 4 418 4C446 4 460 22 460 52L460 312C460 342 444 360 414 360C320 360 160 354 56 348C26 346 8 330 6 300L2 60C0 34 16 20 44 18Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
 .mi .row:nth-child(2){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23F0EAFC'/%3E%3Cstop offset='1' stop-color='%23E8DFF9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M40 16C150 10 330 4 416 6C448 7 460 26 460 58L458 304C458 338 440 356 404 358C300 362 150 360 54 356C22 354 4 336 4 302L2 56C2 30 16 18 40 16Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
-.mi .row:nth-child(3){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FCE6EA'/%3E%3Cstop offset='1' stop-color='%23F9DDE4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M42 30C150 20 320 6 414 4C446 4 460 22 460 54L458 306C458 338 440 356 406 356C300 358 150 360 56 356C24 354 6 336 6 304L4 72C4 46 18 32 42 30Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
-.mi .row:nth-child(4){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23E8EED6'/%3E%3Cstop offset='1' stop-color='%23DCE6C6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M46 6C150 10 320 10 418 14C448 16 460 32 460 64L458 300C458 332 442 350 410 352C300 356 150 362 60 360C26 360 6 342 4 310L2 50C2 22 18 6 46 6Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.mi .row:has(.c3){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FCE6EA'/%3E%3Cstop offset='1' stop-color='%23F9DDE4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M42 30C150 20 320 6 414 4C446 4 460 22 460 54L458 306C458 338 440 356 406 356C300 358 150 360 56 356C24 354 6 336 6 304L4 72C4 46 18 32 42 30Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.mi .row:has(.c4){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 462 362' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23E8EED6'/%3E%3Cstop offset='1' stop-color='%23DCE6C6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M46 6C150 10 320 10 418 14C448 16 460 32 460 64L458 300C458 332 442 350 410 352C300 356 150 362 60 360C26 360 6 342 4 310L2 50C2 22 18 6 46 6Z' fill='url%28%23g%29'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
 
 .mi .rt{max-width:none;font-family:Fraunces,Georgia,serif;font-variation-settings:'SOFT' 100;font-weight:600;font-size:36px;line-height:1.1;letter-spacing:-.015em;color:#4A2A1E;position:relative;z-index:2}
 .mi .rd{max-width:226px;margin-top:20px;font-size:18px;line-height:1.58;color:#5E4536;text-wrap:pretty;position:relative;z-index:2}
-.mi .row:nth-child(4) .rd{max-width:280px}
-.mi .row:nth-child(3) .rd{max-width:236px}
+.mi .row:has(.c4) .rd{max-width:280px}
+.mi .row:has(.c3) .rd{max-width:236px}
 .mi .art{position:absolute;right:0;top:0;width:462px;height:362px;padding:0;margin:0;display:block;pointer-events:none;z-index:1;transform:scale(1.18);transform-origin:100% 0}
 .mi .clay{position:relative;width:462px;height:362px}
 .mi .clay *{position:absolute;box-sizing:border-box}
@@ -1341,13 +1341,13 @@ a{color:#5A4030}a:hover{color:#2a1d14}
   .mi .rows{gap:14px;margin-top:30px}
   .mi .row{min-height:0;padding:60px 26px 22px;display:flex;flex-direction:column}
   .mi .rt{max-width:none;font-size:30px}
-  .mi .rd,.mi .row:nth-child(3) .rd,.mi .row:nth-child(4) .rd{max-width:none;font-size:16px;margin-top:12px;text-wrap:balance}
+  .mi .rd,.mi .row:has(.c3) .rd,.mi .row:has(.c4) .rd{max-width:none;font-size:16px;margin-top:12px;text-wrap:balance}
   .mi .art{position:relative;right:auto;top:auto;width:240px;height:276px;margin:26px auto 0;overflow:visible;transform:none;zoom:1.12}
   .mi .clay{left:-218px;top:-54px}
   .mi .row{padding-bottom:34px}
   .mi .row:nth-child(2) .art{height:304px}.mi .row:nth-child(2) .clay{left:-232px;top:-30px}
-  .mi .row:nth-child(3) .art{height:250px}.mi .row:nth-child(3) .clay{left:-190px;top:-96px}
-  .mi .row:nth-child(4) .art{height:244px}.mi .row:nth-child(4) .clay{left:-224px;top:-100px}
+  .mi .row:has(.c3) .art{height:250px}.mi .row:has(.c3) .clay{left:-190px;top:-96px}
+  .mi .row:has(.c4) .art{height:244px}.mi .row:has(.c4) .clay{left:-224px;top:-100px}
 }
 
 /* language switch */
@@ -1521,7 +1521,7 @@ a{color:#5A4030}a:hover{color:#2a1d14}
 <!-- 1. Help me decide: Noah weighs both, then jumps onto the one Noah would pick -->
 <div class="row">
 
-<h3 class="rt">Neem een beslissing</h3>
+<h3 class="rt">Hulp bij een keuze</h3>
 <div class="art">
 <div class="clay c1" aria-hidden="true">
 <svg class="mln" style="left: 0; top: 0" width="462" height="362" viewBox="0 0 462 362" fill="none" stroke="#BA7A60" stroke-width="5" stroke-linecap="round"><path d="M372 65 L370 83"/><path d="M397 66 L385 85"/><path d="M406 87 L394 96"/></svg>
@@ -1531,7 +1531,7 @@ a{color:#5A4030}a:hover{color:#2a1d14}
 <span class="pivot"></span>
 </div>
 </div>
-<p class="rd">Vergelijk je opties en krijg een eerlijk advies, gebaseerd op wat voor jou belangrijk is.</p>
+<p class="rd">Vergelijk je opties, weeg af wat voor jou belangrijk is en krijg een eerlijk advies.</p>
 </div>
 
 <!-- 2. Practice a conversation: Noah gets the role, then plays it -->
@@ -1550,10 +1550,27 @@ a{color:#5A4030}a:hover{color:#2a1d14}
 <p class="rd">Oefen wat je wilt zeggen terwijl Noah de ander speelt, en krijg feedback op hoe je overkomt.</p>
 </div>
 
+<!-- 4. Insights: your words, Noah connects them, a card you swipe -->
+<div class="row">
+
+<h3 class="rt">Werk aan een<br>persoonlijk doel</h3>
+<div class="art">
+<div class="clay c4" aria-hidden="true">
+<svg class="orbit" width="462" height="362" viewBox="0 0 462 362"><circle cx="342" cy="222" r="94" fill="none" stroke="#A9B494" stroke-width="2.6" stroke-dasharray="7 9" stroke-linecap="round"/></svg>
+<span class="pf tile t1" style="left: 363px; top: 102px; transform: rotate(4deg)"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M11 23a6.2 6.2 0 0 1-.9-12.3A8.2 8.2 0 0 1 25.4 10a6.5 6.5 0 0 1-.2 13z" fill="#A99BF0"/><ellipse cx="15" cy="13" rx="3" ry="1.8" fill="#fff" opacity=".45"/><circle cx="9.5" cy="27" r="2.4" fill="#A99BF0"/><circle cx="5.6" cy="30.4" r="1.5" fill="#A99BF0"/></svg></span>
+<span class="pf tile t2" style="left: 212px; top: 209px; transform: rotate(-6deg)"><svg width="30" height="30" viewBox="0 0 34 34"><path d="M17 29.5S4 22 4 12.6A6.9 6.9 0 0 1 17 9.2a6.9 6.9 0 0 1 13 3.4C30 22 17 29.5 17 29.5z" fill="#E86E93"/></svg></span>
+<span class="pf tile t3" style="left: 366px; top: 273px; transform: rotate(7deg)"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M17 29.5V17" stroke="#5E9440" stroke-width="2.6" stroke-linecap="round"/><path d="M17 18.5C17 11.5 12.4 7 5.2 7c0 7 4.6 11.5 11.8 11.5z" fill="#8DC26A"/><path d="M17 15.4c0-6.2 4-10 11-10 0 6.2-4 10-11 10z" fill="#5E9440"/><path d="M10.5 30h13" stroke="#CDB69D" stroke-width="2.8" stroke-linecap="round"/></svg></span>
+<span class="orb green" style="--s: 92px; left: 296px; top: 178px"><span class="face" style="translate: calc(var(--s) * 0.06) calc(var(--s) * -0.08)"><i></i><i></i></span></span>
+<svg class="spk" style="left: 286px; top: 160px" width="16" height="16" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#F2B33D"/></svg><svg class="spk" style="left: 304px; top: 142px" width="10" height="10" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#8FB874"/></svg><svg class="spk" style="left: 386px; top: 248px" width="12" height="12" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#F2B33D"/></svg>
+</div>
+</div>
+<p class="rd">Ontdek wat je tegenhoudt, krijg helder wat je wilt en zet je inzichten om in volgende stappen.</p>
+</div>
+
 <!-- 3. Themes: Noah walks up the levels, the Insight Card comes up at the top -->
 <div class="row">
 
-<h3 class="rt">Kom los van waar<br>je in vastzit</h3>
+<h3 class="rt">Van gedachten<br>naar actie</h3>
 <div class="art">
 <div class="clay c3" aria-hidden="true">
 <span class="trd" style="left:190px;top:296px;width:58px;height:36px"></span>
@@ -1569,24 +1586,7 @@ a{color:#5A4030}a:hover{color:#2a1d14}
 <svg class="spk" style="left: 436px; top: 158px" width="11" height="11" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#F2B33D"/></svg>
 </div>
 </div>
-<p class="rd">Onderzoek wat er speelt, begrijp wat je tegenhoudt en ontdek wat je volgende stappen zijn.</p>
-</div>
-
-<!-- 4. Insights: your words, Noah connects them, a card you swipe -->
-<div class="row">
-
-<h3 class="rt">Herken je patronen</h3>
-<div class="art">
-<div class="clay c4" aria-hidden="true">
-<svg class="orbit" width="462" height="362" viewBox="0 0 462 362"><circle cx="342" cy="222" r="94" fill="none" stroke="#A9B494" stroke-width="2.6" stroke-dasharray="7 9" stroke-linecap="round"/></svg>
-<span class="pf tile t1" style="left: 363px; top: 102px; transform: rotate(4deg)"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M11 23a6.2 6.2 0 0 1-.9-12.3A8.2 8.2 0 0 1 25.4 10a6.5 6.5 0 0 1-.2 13z" fill="#A99BF0"/><ellipse cx="15" cy="13" rx="3" ry="1.8" fill="#fff" opacity=".45"/><circle cx="9.5" cy="27" r="2.4" fill="#A99BF0"/><circle cx="5.6" cy="30.4" r="1.5" fill="#A99BF0"/></svg></span>
-<span class="pf tile t2" style="left: 212px; top: 209px; transform: rotate(-6deg)"><svg width="30" height="30" viewBox="0 0 34 34"><path d="M17 29.5S4 22 4 12.6A6.9 6.9 0 0 1 17 9.2a6.9 6.9 0 0 1 13 3.4C30 22 17 29.5 17 29.5z" fill="#E86E93"/></svg></span>
-<span class="pf tile t3" style="left: 366px; top: 273px; transform: rotate(7deg)"><svg width="32" height="32" viewBox="0 0 34 34"><path d="M17 29.5V17" stroke="#5E9440" stroke-width="2.6" stroke-linecap="round"/><path d="M17 18.5C17 11.5 12.4 7 5.2 7c0 7 4.6 11.5 11.8 11.5z" fill="#8DC26A"/><path d="M17 15.4c0-6.2 4-10 11-10 0 6.2-4 10-11 10z" fill="#5E9440"/><path d="M10.5 30h13" stroke="#CDB69D" stroke-width="2.8" stroke-linecap="round"/></svg></span>
-<span class="orb green" style="--s: 92px; left: 296px; top: 178px"><span class="face" style="translate: calc(var(--s) * 0.06) calc(var(--s) * -0.08)"><i></i><i></i></span></span>
-<svg class="spk" style="left: 286px; top: 160px" width="16" height="16" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#F2B33D"/></svg><svg class="spk" style="left: 304px; top: 142px" width="10" height="10" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#8FB874"/></svg><svg class="spk" style="left: 386px; top: 248px" width="12" height="12" viewBox="-10 -10 20 20"><path d="M0 -10C1.2 -2.6 2.6 -1.2 10 0C2.6 1.2 1.2 2.6 0 10C-1.2 2.6 -2.6 1.2 -10 0C-2.6 -1.2 -1.2 -2.6 0 -10Z" fill="#F2B33D"/></svg>
-</div>
-</div>
-<p class="rd">Zie wat steeds terugkomt in je gesprekken, van terugkerende twijfels tot bekende situaties.</p>
+<p class="rd">Werk een onderwerp door in vier begeleide stappen en krijg een persoonlijke inzichtkaart met je belangrijkste inzichten en volgende stappen.</p>
 </div>
 
 <!-- 5. Themes: the twelve areas you can pick from -->
