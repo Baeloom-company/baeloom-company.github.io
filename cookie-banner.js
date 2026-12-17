@@ -116,35 +116,30 @@ function initCookieBanner() {
   // Build banner
   const banner = document.createElement('div');
   banner.id = 'baeloom-cookie-banner';
+  // 17 Dec 2026: a floating white card in the app's style (was a full-width bar)
+  if (!document.getElementById('bcb-style')) {
+    const st = document.createElement('style');
+    st.id = 'bcb-style';
+    st.textContent = `
+      #baeloom-cookie-banner .bcb{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9999;max-width:440px;margin:0 auto;box-sizing:border-box;background:#fff;border-radius:24px;box-shadow:0 18px 50px rgba(74,29,0,.18),0 2px 8px rgba(74,29,0,.06);padding:18px 18px 16px;font-family:'Albert Sans',sans-serif;animation:bcbIn .45s cubic-bezier(.2,.8,.2,1) both}
+      @keyframes bcbIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+      @media (prefers-reduced-motion:reduce){#baeloom-cookie-banner .bcb{animation:none}}
+      #baeloom-cookie-banner p{margin:0 2px;font-size:14.5px;color:#7B6455;line-height:1.45;text-wrap:pretty}
+      #baeloom-cookie-banner a{color:#E8611A;font-weight:600;text-decoration:underline;text-decoration-color:rgba(232,97,26,.35);text-underline-offset:3px}
+      #baeloom-cookie-banner .bcb-k{display:flex;gap:10px;margin-top:14px}
+      #baeloom-cookie-banner button{flex:1;height:46px;padding:0 12px;border-radius:999px;font-family:'Albert Sans',sans-serif;font-size:15px;font-weight:700;border:0;cursor:pointer;transition:background-color .15s ease}
+      #baeloom-cookie-banner .bcb-no{background:rgba(74,29,0,.06);color:#4A1D00}
+      #baeloom-cookie-banner .bcb-yes{background:#FF6D1F;color:#fff;box-shadow:0 8px 18px -8px rgba(255,109,31,.6)}
+      @media (hover:hover){#baeloom-cookie-banner .bcb-no:hover{background:rgba(74,29,0,.1)}#baeloom-cookie-banner .bcb-yes:hover{background:#E8611A}}
+    `;
+    document.head.appendChild(st);
+  }
   banner.innerHTML = `
-    <div style="
-      position:fixed;bottom:0;left:0;right:0;z-index:9999;
-      background:#FCF7F0;
-      border-top:1px solid rgba(0,0,0,0.08);
-      padding:16px 24px;
-      display:flex;align-items:center;justify-content:space-between;gap:16px;
-      flex-wrap:wrap;
-      font-family:'Albert Sans',sans-serif;
-      box-shadow:0 -4px 24px rgba(0,0,0,0.06);
-    ">
-      <p style="margin:0;font-size:0.85rem;color:#505050;line-height:1.5;flex:1;min-width:220px;">
-        ${COOKIE_TXT.body}<a href="${COOKIE_NL ? '../cookies.html' : './cookies.html'}" style="color:#FF6D1F;text-decoration:none;">${COOKIE_TXT.link}</a>.
-      </p>
-      <div style="display:flex;gap:10px;flex-shrink:0;">
-        <button onclick="setCookieChoice(false)" style="
-          padding:9px 22px;border-radius:10px;border:1px solid rgba(0,0,0,0.2);
-          background:transparent;font-family:'Albert Sans',sans-serif;font-size:0.85rem;
-          font-weight:500;color:#505050;cursor:pointer;transition:border-color 0.2s;
-        " onmouseover="this.style.borderColor='#1a1a1a'" onmouseout="this.style.borderColor='rgba(0,0,0,0.2)'">
-          ${COOKIE_TXT.decline}
-        </button>
-        <button onclick="setCookieChoice(true)" style="
-          padding:9px 22px;border-radius:10px;border:none;
-          background:#FF6D1F;font-family:'Albert Sans',sans-serif;font-size:0.85rem;
-          font-weight:600;color:white;cursor:pointer;transition:background 0.2s;
-        " onmouseover="this.style.background='#6A2500'" onmouseout="this.style.background='#FF6D1F'">
-          ${COOKIE_TXT.accept}
-        </button>
+    <div class="bcb" role="dialog" aria-live="polite">
+      <p>${COOKIE_TXT.body}<a href="${COOKIE_NL ? '../cookies.html' : './cookies.html'}">${COOKIE_TXT.link}</a>.</p>
+      <div class="bcb-k">
+        <button type="button" class="bcb-no" onclick="setCookieChoice(false)">${COOKIE_TXT.decline}</button>
+        <button type="button" class="bcb-yes" onclick="setCookieChoice(true)">${COOKIE_TXT.accept}</button>
       </div>
     </div>
   `;
